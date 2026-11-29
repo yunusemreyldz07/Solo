@@ -87,6 +87,7 @@ void bench() {
     Board board;
     if (ttTable.count() == 0) ttTable.resize(128);
     ttTable.clear();
+    std::memset(pawnCorrectionHistory, 0, sizeof(pawnCorrectionHistory));
 
     for (size_t i = 0; i < fens.size(); ++i) {
         clear_history();
