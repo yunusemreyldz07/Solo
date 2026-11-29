@@ -1,5 +1,5 @@
 CXX := g++
-CXXFLAGS := -O3 -std=c++23 -ffast-math -flto -march=native -pthread
+CXXFLAGS := -O3 -std=c++23 -ffast-math -flto -flto-partition=one -march=native -pthread
 STRIP := strip
 
 ifeq ($(OS),Windows_NT)
